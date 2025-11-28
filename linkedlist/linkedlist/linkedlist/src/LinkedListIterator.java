@@ -11,6 +11,7 @@ public class LinkedListIterator implements Iterator<Integer> {
 
     @Override
     public boolean hasNext() {
+        System.out.println();
         return aktualni>0;
     }
 
