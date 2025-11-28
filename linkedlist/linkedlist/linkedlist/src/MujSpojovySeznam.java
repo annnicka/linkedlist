@@ -100,7 +100,7 @@ public class MujSpojovySeznam {
         return false;
     }
 
-    private class Node{
+    public class Node{
         int value;
         Node next;
 
